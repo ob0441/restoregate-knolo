@@ -1,0 +1,112 @@
+{
+  "schema": "restoregate-report-v1",
+  "imagePin": {
+    "sha256": "54eb36ac33bc40d3e5232c1b74a6cad9caa8610c159d0df71b4104e393d8b167",
+    "stateRoot": "sha256-e35496f992fdb92d059dd1a77d586861ebab0a485cb0682ff502670ccb61eb6c"
+  },
+  "policy": {
+    "schema": "restoregate-policy-v1",
+    "requiredRoles": [
+      "database",
+      "configuration",
+      "key-recovery"
+    ],
+    "maxAgeHours": 72
+  },
+  "results": [
+    {
+      "caseId": "rgcase001",
+      "status": "READY",
+      "reasons": [],
+      "policyObjectId": "sha256-11e8a77dd247663bd7218c7fe0e5bfd469f99f24c2f6e584a323262501049284",
+      "evidenceObjectId": "sha256-82b0d32af045bb4756d821c9af42a6f4994ce520e6f3f596d7089505b607861f",
+      "receipt": "rgcase001.receipt.json",
+      "policyReceipt": "rgpolicy001.receipt.json"
+    },
+    {
+      "caseId": "rgcase002",
+      "status": "HOLD",
+      "reasons": [
+        "NO_CURRENT_ISOLATED_RESTORE:key-recovery"
+      ],
+      "policyObjectId": "sha256-11e8a77dd247663bd7218c7fe0e5bfd469f99f24c2f6e584a323262501049284",
+      "evidenceObjectId": "sha256-8628b50b2cc225d82256311f088e42fc6a11564a5ea5a226bbeef8f9ab02406d",
+      "receipt": "rgcase002.receipt.json",
+      "policyReceipt": "rgpolicy001.receipt.json"
+    },
+    {
+      "caseId": "rgcase003",
+      "status": "HOLD",
+      "reasons": [
+        "NO_CURRENT_ISOLATED_RESTORE:key-recovery"
+      ],
+      "policyObjectId": "sha256-11e8a77dd247663bd7218c7fe0e5bfd469f99f24c2f6e584a323262501049284",
+      "evidenceObjectId": "sha256-c977e3642d15d27032275678d17bbf659d52238eeb0f18d41a063dd813dee598",
+      "receipt": "rgcase003.receipt.json",
+      "policyReceipt": "rgpolicy001.receipt.json"
+    },
+    {
+      "caseId": "rgcase004",
+      "status": "BLOCK",
+      "reasons": [
+        "CONTENT_MISMATCH:configuration"
+      ],
+      "policyObjectId": "sha256-11e8a77dd247663bd7218c7fe0e5bfd469f99f24c2f6e584a323262501049284",
+      "evidenceObjectId": "sha256-02c80143080eb388b0858a51eec5e772f54fc4fb862b430b31a5f0eda38f2b36",
+      "receipt": "rgcase004.receipt.json",
+      "policyReceipt": "rgpolicy001.receipt.json"
+    },
+    {
+      "caseId": "rgcase005",
+      "status": "BLOCK",
+      "reasons": [
+        "CONFLICTING_RESULTS:database",
+        "CONTENT_MISMATCH:database"
+      ],
+      "policyObjectId": "sha256-11e8a77dd247663bd7218c7fe0e5bfd469f99f24c2f6e584a323262501049284",
+      "evidenceObjectId": "sha256-8ab4c234ebabff87a60cd9e0be963e4d00064f7e999f503f3f44dfa2f2cabeed",
+      "receipt": "rgcase005.receipt.json",
+      "policyReceipt": "rgpolicy001.receipt.json"
+    },
+    {
+      "caseId": "rgcase006",
+      "status": "HOLD",
+      "reasons": [
+        "NO_CURRENT_ISOLATED_RESTORE:key-recovery",
+        "WRONG_SNAPSHOT:key-recovery"
+      ],
+      "policyObjectId": "sha256-11e8a77dd247663bd7218c7fe0e5bfd469f99f24c2f6e584a323262501049284",
+      "evidenceObjectId": "sha256-91bc75074248b5b505c0b86c5d1e3b41c1d1abbc34e3c8dc7a648ea6d18e2998",
+      "receipt": "rgcase006.receipt.json",
+      "policyReceipt": "rgpolicy001.receipt.json"
+    },
+    {
+      "caseId": "rgcase007",
+      "status": "HOLD",
+      "reasons": [
+        "NO_CURRENT_ISOLATED_RESTORE:key-recovery"
+      ],
+      "policyObjectId": "sha256-11e8a77dd247663bd7218c7fe0e5bfd469f99f24c2f6e584a323262501049284",
+      "evidenceObjectId": "sha256-94dc5c1270d0e53e2dd02bc9ab0a917d6c9e20b553fc86f7cf3801f7f9777a4f",
+      "receipt": "rgcase007.receipt.json",
+      "policyReceipt": "rgpolicy001.receipt.json"
+    },
+    {
+      "caseId": "rgcase008",
+      "status": "HOLD",
+      "reasons": [
+        "UNAVAILABLE:key-recovery"
+      ],
+      "policyObjectId": "sha256-11e8a77dd247663bd7218c7fe0e5bfd469f99f24c2f6e584a323262501049284",
+      "evidenceObjectId": "sha256-bdf36a03f4d5d90a6c188d3859a2ed501b6958f866abbce50bd29f82279db4ec",
+      "receipt": "rgcase008.receipt.json",
+      "policyReceipt": "rgpolicy001.receipt.json"
+    }
+  ],
+  "controls": {
+    "unknownCase": "no exact match",
+    "alteredPin": "verify and cite rejected",
+    "alteredImage": "verify rejected"
+  },
+  "note": "Receipts replay retrieval and integrity, not the truth of observations or decision."
+}

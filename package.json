@@ -1,0 +1,1 @@
+{"name":"restoregate-knolo-demo","version":"0.1.0","private":true,"type":"module","scripts":{"test":"node --test test/*.test.mjs","build:proof":"node scripts/proof.mjs"},"dependencies":{"@knolo/box":"0.1.4","@knolo/cli":"6.2.13","@knolo/mcp":"0.2.6"}}

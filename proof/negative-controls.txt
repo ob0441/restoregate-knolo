@@ -1,0 +1,8 @@
+Altered receipt pin: verify and cite rejected
+knolo: Receipt bundle pack byte digest mismatch.
+knolo: Receipt bundle pack byte digest mismatch. Nothing was written.
+
+Altered image: verify rejected
+knolo: Receipt bundle pack byte digest mismatch.
+
+Unknown case: no exact evidence match (asserted in proof script)

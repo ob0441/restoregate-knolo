@@ -1,0 +1,27 @@
+
+> restoregate-knolo-demo@0.1.0 test
+> node --test test/*.test.mjs
+
+✔ fixture 1 (1.554575ms)
+✔ fixture 2 (0.193017ms)
+✔ fixture 3 (0.139799ms)
+✔ fixture 4 (0.126158ms)
+✔ fixture 5 (0.168741ms)
+✔ fixture 6 (0.105788ms)
+✔ fixture 7 (0.092788ms)
+✔ fixture 8 (0.091706ms)
+✔ unknown policy field fails closed (0.169372ms)
+✔ invalid calendar date fails closed (0.168411ms)
+✔ future observation cannot fill required role (0.215341ms)
+✔ duplicate equal observations are harmless (0.123674ms)
+✔ order does not change conflict result (0.190524ms)
+✔ missing or duplicate machine record rejected (2.499914ms)
+✔ unknown observation fields fail closed (0.423752ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 70.440088

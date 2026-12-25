@@ -1,0 +1,9 @@
+rgcase001 READY 
+rgcase002 HOLD NO_CURRENT_ISOLATED_RESTORE:key-recovery
+rgcase003 HOLD NO_CURRENT_ISOLATED_RESTORE:key-recovery
+rgcase004 BLOCK CONTENT_MISMATCH:configuration
+rgcase005 BLOCK CONFLICTING_RESULTS:database, CONTENT_MISMATCH:database
+rgcase006 HOLD NO_CURRENT_ISOLATED_RESTORE:key-recovery, WRONG_SNAPSHOT:key-recovery
+rgcase007 HOLD NO_CURRENT_ISOLATED_RESTORE:key-recovery
+rgcase008 HOLD UNAVAILABLE:key-recovery
+PASS: pinned image, nine portable receipt/citation pairs and eight independently recomputed decisions.
